@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="co.edu.upn.arena.InicioController"
+      spacing="18" styleClass="pagina">
+
+    <!-- Portada oscura con el mapa -->
+    <HBox styleClass="portada" alignment="CENTER_LEFT" spacing="24">
+        <VBox spacing="8" HBox.hgrow="ALWAYS">
+            <Label text="GRIETA DEL INVOCADOR" styleClass="portada-etiqueta"/>
+            <Label text="Mundial de League of Legends" styleClass="portada-titulo" wrapText="true"/>
+            <Label text="Registra jugadores, arma los equipos y sigue el mundial línea por línea."
+                   styleClass="portada-texto" wrapText="true"/>
+            <Region prefHeight="8"/>
+            <HBox spacing="12" alignment="CENTER_LEFT" styleClass="mvp-mini">
+                <ImageView fitWidth="40" fitHeight="40">
+                    <image>
+                        <Image url="@img/laurel.png"/>
+                    </image>
+                </ImageView>
+                <VBox>
+                    <Label text="MVP ACTUAL" styleClass="mvp-titulo"/>
+                    <Label fx:id="lblMvp" styleClass="mvp-mini-nombre"/>
+                </VBox>
+            </HBox>
+        </VBox>
+        <ImageView fitHeight="210" preserveRatio="true">
+            <image>
+                <Image url="@img/grieta.png"/>
+            </image>
+        </ImageView>
+    </HBox>
+
+    <!-- Tres números del mundial -->
+    <HBox spacing="14">
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label fx:id="lblEquipos" text="0" styleClass="numero"/>
+            <Label text="Equipos inscritos" styleClass="etiqueta"/>
+        </VBox>
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label fx:id="lblJugadores" text="0" styleClass="numero"/>
+            <Label text="Jugadores registrados" styleClass="etiqueta"/>
+        </VBox>
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label fx:id="lblPartidos" text="0" styleClass="numero"/>
+            <Label text="Partidos jugados" styleClass="etiqueta"/>
+        </VBox>
+    </HBox>
+
+    <!-- Los partidos que faltan por jugar -->
+    <VBox styleClass="tarjeta" spacing="4" VBox.vgrow="ALWAYS">
+        <Label text="Próximos partidos" styleClass="subtitulo"/>
+        <ListView fx:id="listaProximos" styleClass="lista-proximos" VBox.vgrow="ALWAYS">
+            <placeholder>
+                <Label text="No hay partidos programados." styleClass="vacio"/>
+            </placeholder>
+        </ListView>
+    </VBox>
+</VBox>

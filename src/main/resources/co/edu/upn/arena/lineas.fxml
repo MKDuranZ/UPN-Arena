@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="co.edu.upn.arena.LineaController"
+      spacing="14" styleClass="pagina">
+
+    <HBox spacing="10" alignment="BASELINE_LEFT">
+        <Label text="Líneas y MVP" styleClass="titulo"/>
+        <Label fx:id="lblLinea" text="Top" styleClass="titulo-linea"/>
+    </HBox>
+
+    <HBox spacing="8">
+        <Button fx:id="btnTop" text="Top" onAction="#verTop">
+            <graphic>
+                <ImageView fitWidth="16" fitHeight="16">
+                    <image>
+                        <Image url="@img/top.png"/>
+                    </image>
+                </ImageView>
+            </graphic>
+        </Button>
+        <Button fx:id="btnJungla" text="Jungla" onAction="#verJungla">
+            <graphic>
+                <ImageView fitWidth="16" fitHeight="16">
+                    <image>
+                        <Image url="@img/jungla.png"/>
+                    </image>
+                </ImageView>
+            </graphic>
+        </Button>
+        <Button fx:id="btnMid" text="Mid" onAction="#verMid">
+            <graphic>
+                <ImageView fitWidth="16" fitHeight="16">
+                    <image>
+                        <Image url="@img/mid.png"/>
+                    </image>
+                </ImageView>
+            </graphic>
+        </Button>
+        <Button fx:id="btnAdc" text="ADC" onAction="#verAdc">
+            <graphic>
+                <ImageView fitWidth="16" fitHeight="16">
+                    <image>
+                        <Image url="@img/adc.png"/>
+                    </image>
+                </ImageView>
+            </graphic>
+        </Button>
+        <Button fx:id="btnSoporte" text="Soporte" onAction="#verSoporte">
+            <graphic>
+                <ImageView fitWidth="16" fitHeight="16">
+                    <image>
+                        <Image url="@img/soporte.png"/>
+                    </image>
+                </ImageView>
+            </graphic>
+        </Button>
+        <Button fx:id="btnGeneral" text="General" onAction="#verGeneral"/>
+    </HBox>
+
+    <!-- Tarjeta del mejor de la línea -->
+    <HBox styleClass="tarjeta-mvp" spacing="18" alignment="CENTER_LEFT">
+        <ImageView fitWidth="64" fitHeight="64">
+            <image>
+                <Image url="@img/laurel.png"/>
+            </image>
+        </ImageView>
+        <VBox spacing="2">
+            <Label fx:id="lblTituloMvp" styleClass="mvp-titulo"/>
+            <Label fx:id="lblNombreMvp" styleClass="mvp-nombre"/>
+            <Label fx:id="lblDetalleMvp" styleClass="mvp-detalle"/>
+        </VBox>
+    </HBox>
+
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+        <placeholder>
+            <Label text="Todavía no hay estadísticas en esta línea." styleClass="vacio"/>
+        </placeholder>
+        <columns>
+            <TableColumn fx:id="colPos" text="#" prefWidth="42"/>
+            <TableColumn fx:id="colAlias" text="Jugador" prefWidth="110"/>
+            <TableColumn fx:id="colEquipo" text="Equipo" prefWidth="134"/>
+            <TableColumn fx:id="colLinea" text="Línea" prefWidth="105"/>
+            <TableColumn fx:id="colPJ" text="PJ" prefWidth="36"/>
+            <TableColumn fx:id="colKills" text="K" prefWidth="36"/>
+            <TableColumn fx:id="colMuertes" text="D" prefWidth="36"/>
+            <TableColumn fx:id="colAsistencias" text="A" prefWidth="36"/>
+            <TableColumn fx:id="colKda" text="KDA" prefWidth="55"/>
+            <TableColumn fx:id="colCs" text="CS" prefWidth="50"/>
+            <TableColumn fx:id="colObjetivos" text="Obj" prefWidth="45"/>
+            <TableColumn fx:id="colRobos" text="Rob" prefWidth="45"/>
+            <TableColumn fx:id="colPuntaje" text="Pts" prefWidth="60"/>
+        </columns>
+    </TableView>
+
+    <Label text="Puntaje por partido: kill 3, asistencia 2, muerte -2, objetivo 2, robo 5 y 1 punto por cada 20 de farm."
+           styleClass="nota"/>
+</VBox>

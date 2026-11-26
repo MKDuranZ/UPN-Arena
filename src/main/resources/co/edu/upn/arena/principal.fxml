@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="co.edu.upn.arena.PrincipalController">
+    <left>
+        <VBox styleClass="menu">
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <ImageView fitWidth="34" fitHeight="34">
+                    <image>
+                        <Image url="@img/icono.png"/>
+                    </image>
+                </ImageView>
+                <Label text="UPN Arena" styleClass="logo"/>
+            </HBox>
+            <Label text="MUNDIAL DE LOL" styleClass="logo-sub"/>
+
+            <Button fx:id="btnInicio" text="Inicio" onAction="#verInicio"/>
+            <Button fx:id="btnJugadores" text="Jugadores" onAction="#verJugadores"/>
+            <Button fx:id="btnEquipos" text="Equipos" onAction="#verEquipos"/>
+            <Button fx:id="btnPartidos" text="Partidos" onAction="#verPartidos"/>
+            <Button fx:id="btnClasificacion" text="Clasificación" onAction="#verClasificacion"/>
+            <Button fx:id="btnEstadisticas" text="Estadísticas" onAction="#verEstadisticas"/>
+            <Button fx:id="btnLineas" text="Líneas y MVP" onAction="#verLineas"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+            <Label text="Informática 2 · UPN" styleClass="menu-pie"/>
+            <Label text="Fotos de campeones: Riot Games" styleClass="menu-pie" wrapText="true" maxWidth="178"/>
+        </VBox>
+    </left>
+    <center>
+        <StackPane fx:id="contenido"/>
+    </center>
+</BorderPane>

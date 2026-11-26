@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="co.edu.upn.arena.EstadisticaController"
+      spacing="12" styleClass="pagina">
+
+    <Label text="Estadísticas por partido" styleClass="titulo"/>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <ComboBox fx:id="cbPartido" promptText="1. Partido finalizado" onAction="#elegirPartido" prefWidth="320"/>
+        <ComboBox fx:id="cbJugador" promptText="2. Jugador" prefWidth="280"/>
+    </HBox>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <TextField fx:id="txtKills" promptText="Kills" prefWidth="75"/>
+        <TextField fx:id="txtMuertes" promptText="Muertes" prefWidth="75"/>
+        <TextField fx:id="txtAsistencias" promptText="Asist." prefWidth="75"/>
+        <TextField fx:id="txtCs" promptText="Farm (CS)" prefWidth="85"/>
+        <TextField fx:id="txtObjetivos" promptText="Objetivos" prefWidth="85"/>
+        <TextField fx:id="txtRobos" promptText="Robados" prefWidth="85"/>
+        <Button text="Guardar" onAction="#guardar" styleClass="boton-principal"/>
+        <Button text="Eliminar" onAction="#eliminar" styleClass="boton-peligro"/>
+    </HBox>
+
+    <Label text="Objetivos: dragones, barones y torres tomados con el equipo. Robados: los que le quitó al rival."
+           styleClass="nota"/>
+
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+        <placeholder>
+            <Label text="Elige un partido finalizado para ver o registrar estadísticas." styleClass="vacio"/>
+        </placeholder>
+        <columns>
+            <TableColumn fx:id="colAlias" text="Jugador" prefWidth="140"/>
+            <TableColumn fx:id="colEquipo" text="Equipo" prefWidth="140"/>
+            <TableColumn fx:id="colLinea" text="Línea" prefWidth="100"/>
+            <TableColumn fx:id="colKills" text="K" prefWidth="45"/>
+            <TableColumn fx:id="colMuertes" text="D" prefWidth="45"/>
+            <TableColumn fx:id="colAsistencias" text="A" prefWidth="45"/>
+            <TableColumn fx:id="colKda" text="KDA" prefWidth="60"/>
+            <TableColumn fx:id="colCs" text="CS" prefWidth="55"/>
+            <TableColumn fx:id="colObjetivos" text="Obj" prefWidth="50"/>
+            <TableColumn fx:id="colRobos" text="Robos" prefWidth="60"/>
+        </columns>
+    </TableView>
+</VBox>

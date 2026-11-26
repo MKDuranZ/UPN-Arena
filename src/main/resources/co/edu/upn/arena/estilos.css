@@ -1,0 +1,340 @@
+/* Colores de UPN Arena, sacados del logo de League of Legends
+   #010A13 negro azulado · #0A1428 fondo · #091428 tarjetas · #0A323C azul petróleo
+   #0AC8B9 cian · #C8AA6E dorado · #785A28 dorado oscuro · #F0E6D2 marfil · #A09B8C gris */
+
+/* Toda la aplicación */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13.5px;
+    -fx-background-color: #0A1428;
+    /* Colores base de JavaFX: así todos los controles salen oscuros con letra clara */
+    -fx-base: #091428;
+    -fx-control-inner-background: #010A13;
+    -fx-accent: #0A323C;
+    -fx-focus-color: #C8AA6E;
+    -fx-faint-focus-color: transparent;
+    -fx-text-base-color: #F0E6D2;
+    -fx-prompt-text-fill: #7A766B;
+}
+.label {
+    -fx-text-fill: #F0E6D2;
+}
+
+/* Pantalla de carga */
+.carga {
+    -fx-background-color: radial-gradient(center 50% 38%, radius 75%, #0A323C, #010A13);
+}
+.carga-logo {
+    -fx-font-family: "Cinzel";
+    -fx-font-weight: bold;
+    -fx-font-size: 46px;
+    -fx-text-fill: #C8AA6E;
+}
+.carga-texto {
+    -fx-text-fill: #A09B8C;
+    -fx-font-size: 12px;
+}
+.porcentaje {
+    -fx-text-fill: #0AC8B9;
+    -fx-font-size: 12px;
+}
+.consejo {
+    -fx-text-fill: #CDFAFA;
+    -fx-font-style: italic;
+}
+.progress-bar .track {
+    -fx-background-color: #091428;
+    -fx-border-color: #785A28;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+.progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, #0397AB, #0AC8B9);
+    -fx-background-radius: 6;
+    -fx-background-insets: 1;
+}
+
+/* Menú lateral */
+.menu {
+    -fx-background-color: linear-gradient(to bottom, #010A13, #091428);
+    -fx-padding: 22 16 18 16;
+    -fx-spacing: 6;
+    -fx-pref-width: 210;
+}
+.logo {
+    -fx-font-family: "Cinzel";
+    -fx-font-weight: bold;
+    -fx-font-size: 21px;
+    -fx-text-fill: #C8AA6E;
+}
+.logo-sub {
+    -fx-text-fill: #0AC8B9;
+    -fx-font-size: 10.5px;
+    -fx-padding: 2 0 18 44;
+}
+.menu .button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #A09B8C;
+    -fx-pref-width: 178;
+    -fx-alignment: center-left;
+    -fx-padding: 9 12 9 12;
+    -fx-border-width: 0;
+}
+.menu .button:hover {
+    -fx-background-color: #0A1428;
+    -fx-text-fill: #F0E6D2;
+}
+/* El botón de la pantalla abierta (PrincipalController le pone la clase "activo") */
+.menu .button.activo {
+    -fx-background-color: #0A323C;
+    -fx-text-fill: #F0E6D2;
+    -fx-font-weight: bold;
+    -fx-border-color: #C8AA6E;
+    -fx-border-width: 0 0 0 3;
+}
+.menu-pie {
+    -fx-text-fill: #5B5A56;
+    -fx-font-size: 10.5px;
+}
+
+/* Cada pantalla */
+.pagina {
+    -fx-padding: 26 28 22 28;
+}
+.titulo {
+    -fx-font-family: "Cinzel";
+    -fx-font-weight: bold;
+    -fx-font-size: 25px;
+    -fx-text-fill: #F0E6D2;
+}
+.titulo-linea {
+    -fx-font-family: "Cinzel";
+    -fx-font-weight: bold;
+    -fx-font-size: 25px;
+    -fx-text-fill: #C8AA6E;
+}
+.subtitulo {
+    -fx-font-weight: bold;
+    -fx-text-fill: #C8AA6E;
+}
+.nota {
+    -fx-text-fill: #8C887C;
+    -fx-font-size: 11.5px;
+}
+.vacio {
+    -fx-text-fill: #5B5A56;
+}
+
+/* Inicio: portada, tarjetas con números y próximos partidos */
+.portada {
+    -fx-background-color: linear-gradient(to right, #091428, #0A323C);
+    -fx-background-radius: 16;
+    -fx-border-color: #785A28;
+    -fx-border-radius: 16;
+    -fx-padding: 26 30 26 30;
+}
+.portada-etiqueta {
+    -fx-text-fill: #0AC8B9;
+    -fx-font-size: 11px;
+}
+.portada-titulo {
+    -fx-font-family: "Cinzel";
+    -fx-font-weight: bold;
+    -fx-font-size: 30px;
+    -fx-text-fill: #C8AA6E;
+}
+.mvp-mini {
+    -fx-background-color: rgba(1, 10, 19, 0.55);
+    -fx-background-radius: 10;
+    -fx-border-color: #463714;
+    -fx-border-radius: 10;
+    -fx-padding: 8 16 8 10;
+    -fx-max-width: 360;
+}
+.mvp-mini-nombre {
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+}
+.tarjeta {
+    -fx-background-color: #010A13;
+    -fx-background-radius: 12;
+    -fx-border-color: #463714;
+    -fx-border-radius: 12;
+    -fx-padding: 18 20 18 20;
+}
+.numero {
+    -fx-font-family: "Cinzel";
+    -fx-font-weight: bold;
+    -fx-font-size: 34px;
+    -fx-text-fill: #C8AA6E;
+}
+.etiqueta {
+    -fx-text-fill: #A09B8C;
+    -fx-font-size: 12px;
+}
+
+/* Tarjeta del MVP (Líneas y MVP) */
+.tarjeta-mvp {
+    -fx-background-color: linear-gradient(to right, #091428, #0A323C);
+    -fx-background-radius: 12;
+    -fx-border-color: #785A28;
+    -fx-border-radius: 12;
+    -fx-padding: 14 22 14 18;
+}
+.mvp-titulo {
+    -fx-text-fill: #0AC8B9;
+    -fx-font-size: 11px;
+}
+.mvp-nombre {
+    -fx-font-family: "Cinzel";
+    -fx-font-weight: bold;
+    -fx-font-size: 26px;
+    -fx-text-fill: #C8AA6E;
+}
+.mvp-detalle {
+    -fx-font-size: 12.5px;
+}
+
+/* Botones */
+.button {
+    -fx-background-color: #1E2328;
+    -fx-text-fill: #F0E6D2;
+    -fx-border-color: #785A28;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 7 14 7 14;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-border-color: #C8AA6E;
+}
+.boton-principal {
+    -fx-background-color: #0A323C;
+    -fx-text-fill: #CDFAFA;
+    -fx-border-color: #0AC8B9;
+    -fx-font-weight: bold;
+}
+.boton-principal:hover {
+    -fx-background-color: #005A82;
+}
+.boton-peligro {
+    -fx-background-color: #2A1015;
+    -fx-text-fill: #F2B8B0;
+    -fx-border-color: #B5483A;
+}
+.boton-peligro:hover {
+    -fx-background-color: #4A1A1F;
+}
+/* El botón de la línea que se está viendo (LineaController le pone la clase) */
+.linea-activa {
+    -fx-background-color: #0A323C;
+    -fx-border-color: #0AC8B9;
+    -fx-font-weight: bold;
+}
+
+/* Campos de texto y listas desplegables */
+.text-field, .combo-box, .date-picker {
+    -fx-background-color: #010A13;
+    -fx-border-color: #3C3C41;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+.text-field {
+    -fx-text-fill: #F0E6D2;
+    -fx-prompt-text-fill: #7A766B;    /* el texto gris de ayuda dentro de las casillas */
+}
+.text-field:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: #C8AA6E;
+}
+.date-picker .text-field {
+    -fx-border-width: 0;
+}
+.combo-box .arrow, .date-picker .arrow {
+    -fx-background-color: #C8AA6E;
+}
+.combo-box .arrow-button, .date-picker .arrow-button {
+    -fx-background-color: transparent;
+}
+/* La casilla del combo: sin fondo propio, y en gris cuando no hay nada elegido */
+.combo-box > .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #F0E6D2;
+}
+.combo-box > .list-cell:empty {
+    -fx-text-fill: #7A766B;
+}
+
+/* Tablas y listas */
+.table-view, .list-view {
+    -fx-background-color: #010A13;
+    -fx-border-color: #463714;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+.table-view .column-header-background, .table-view .column-header, .table-view .filler {
+    -fx-background-color: #010A13;
+    -fx-border-color: transparent transparent #463714 transparent;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #C8AA6E;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+.table-row-cell {
+    -fx-background-color: #010A13;
+    -fx-cell-size: 34px;
+    -fx-border-color: transparent transparent #121A24 transparent;
+}
+.table-row-cell:hover {
+    -fx-background-color: #0B1A2A;
+}
+.table-row-cell:selected {
+    -fx-background-color: #0A323C;
+}
+.list-cell {
+    -fx-padding: 7 10 7 10;
+    -fx-background-color: #010A13;
+}
+.list-cell:filled:hover {
+    -fx-background-color: #0B1A2A;
+}
+.list-cell:filled:selected {
+    -fx-background-color: #0A323C;
+    -fx-text-fill: #CDFAFA;
+}
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #CDFAFA;
+}
+
+/* Calendario del selector de fecha */
+.date-picker-popup, .date-cell {
+    -fx-background-color: #010A13;
+}
+.date-cell:hover, .date-cell:selected {
+    -fx-background-color: #0A323C;
+}
+
+/* Ventanas de mensaje (Mensajes.java) */
+.dialog-pane {
+    -fx-background-color: #091428;
+    -fx-border-color: #785A28;
+}
+.dialog-pane .button-bar .container {
+    -fx-background-color: #091428;
+}
+
+/* Barras de desplazamiento */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #3C3C41;
+    -fx-background-radius: 6;
+}
+
+/* Lista de próximos partidos en Inicio: sin borde ni fondo, se ve como texto dentro de la tarjeta.
+   Va al final del archivo para que le gane a las reglas de .list-view y .list-cell */
+.lista-proximos, .lista-proximos .list-cell {
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+}

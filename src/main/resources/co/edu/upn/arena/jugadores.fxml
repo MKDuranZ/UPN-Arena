@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="co.edu.upn.arena.JugadorController"
+      spacing="12" styleClass="pagina">
+
+    <Label text="Jugadores" styleClass="titulo"/>
+
+    <HBox spacing="8">
+        <TextField fx:id="txtNombre" promptText="Nombre completo" prefWidth="200"/>
+        <TextField fx:id="txtAlias" promptText="Alias de invocador"/>
+        <ComboBox fx:id="cbLinea" promptText="Línea" prefWidth="130"/>
+        <ComboBox fx:id="cbCampeon" promptText="Campeón" prefWidth="190"/>
+    </HBox>
+
+    <HBox spacing="8">
+        <Button text="Guardar" onAction="#guardar" styleClass="boton-principal"/>
+        <Button text="Actualizar" onAction="#actualizar"/>
+        <Button text="Eliminar" onAction="#eliminar" styleClass="boton-peligro"/>
+        <Button text="Limpiar" onAction="#limpiar"/>
+    </HBox>
+
+    <TableView fx:id="tabla" onMouseClicked="#seleccionar" VBox.vgrow="ALWAYS">
+        <placeholder>
+            <Label text="Aún no hay jugadores. Registra el primero arriba." styleClass="vacio"/>
+        </placeholder>
+        <columns>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="230"/>
+            <TableColumn fx:id="colAlias" text="Alias" prefWidth="170"/>
+            <TableColumn fx:id="colLinea" text="Línea" prefWidth="120"/>
+            <TableColumn fx:id="colCampeon" text="Campeón" prefWidth="180"/>
+        </columns>
+    </TableView>
+</VBox>

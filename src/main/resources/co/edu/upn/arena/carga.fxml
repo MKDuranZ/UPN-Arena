@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="co.edu.upn.arena.CargaController"
+      alignment="CENTER" spacing="10" styleClass="carga">
+
+    <ImageView fx:id="mapa" fitHeight="380" preserveRatio="true" opacity="0">
+        <image>
+            <Image url="@img/grieta.png"/>
+        </image>
+    </ImageView>
+
+    <Label text="UPN Arena" styleClass="carga-logo"/>
+    <Label text="MUNDIAL DE LEAGUE OF LEGENDS" styleClass="carga-texto"/>
+
+    <HBox alignment="CENTER" spacing="12">
+        <ProgressBar fx:id="barra" prefWidth="380" progress="0"/>
+        <Label fx:id="lblPorcentaje" text="0 %" styleClass="porcentaje" minWidth="40"/>
+    </HBox>
+
+    <Label fx:id="lblConsejo" styleClass="consejo"/>
+</VBox>

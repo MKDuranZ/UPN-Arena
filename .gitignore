@@ -1,0 +1,12 @@
+# Compilados de Maven
+target/
+
+# Base de datos local: cada computador crea la suya al abrir la app
+arena.db
+
+# Configuración de editores
+.vscode/
+.idea/
+nbproject/
+nbactions.xml
+*.iml
