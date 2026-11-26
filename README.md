@@ -5,6 +5,7 @@ Aplicación de escritorio para organizar un mundial de League of Legends en la u
 ## Equipo
 
 - Mark Durán Zona
+- Jeison Felipe Palomino Ulloa
 
 ## Cómo ejecutar
 
